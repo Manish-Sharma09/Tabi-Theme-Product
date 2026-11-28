@@ -60,7 +60,7 @@
         "message_first10": {
           "type": "message",
           "settings": {
-            "text": "Black Friday Sale Is Live Now",
+            "text": "Black Friday Sale Ends At 11:59 PM Tonight",
             "link_label": "",
             "link": "shopify://collections/all"
           }
@@ -73,18 +73,19 @@
             "link": ""
           }
         },
-        "message_mTHNAD": {
-          "type": "message",
-          "settings": {
-            "text": "27th to 29th Nov or Until Stocks Last",
-            "link_label": "",
-            "link": ""
-          }
-        },
         "message_aMTDRU": {
           "type": "message",
           "settings": {
             "text": "Use Code BF20 At Checkout",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "message_mTHNAD": {
+          "type": "message",
+          "disabled": true,
+          "settings": {
+            "text": "27th to 29th Nov or Until Stocks Last",
             "link_label": "",
             "link": ""
           }
@@ -102,8 +103,8 @@
       "block_order": [
         "message_first10",
         "message_C47bqf",
-        "message_mTHNAD",
         "message_aMTDRU",
+        "message_mTHNAD",
         "message_handcrafted"
       ],
       "settings": {
