@@ -106,6 +106,7 @@
         "message_aMTDRU",
         "message_handcrafted"
       ],
+      "disabled": true,
       "settings": {
         "autoplay": true,
         "speed": 5,
