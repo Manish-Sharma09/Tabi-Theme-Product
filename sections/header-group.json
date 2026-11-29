@@ -60,9 +60,17 @@
         "message_first10": {
           "type": "message",
           "settings": {
-            "text": "Black Friday Sale Ends At 11:59 PM Tonight",
+            "text": "Black Friday Weekend Sale",
             "link_label": "",
             "link": "shopify://collections/all"
+          }
+        },
+        "message_mTHNAD": {
+          "type": "message",
+          "settings": {
+            "text": "27th to 29th Nov or Until Stocks Last",
+            "link_label": "",
+            "link": ""
           }
         },
         "message_C47bqf": {
@@ -81,15 +89,6 @@
             "link": ""
           }
         },
-        "message_mTHNAD": {
-          "type": "message",
-          "disabled": true,
-          "settings": {
-            "text": "27th to 29th Nov or Until Stocks Last",
-            "link_label": "",
-            "link": ""
-          }
-        },
         "message_handcrafted": {
           "type": "message",
           "disabled": true,
@@ -102,9 +101,9 @@
       },
       "block_order": [
         "message_first10",
+        "message_mTHNAD",
         "message_C47bqf",
         "message_aMTDRU",
-        "message_mTHNAD",
         "message_handcrafted"
       ],
       "settings": {
