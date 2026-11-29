@@ -65,14 +65,6 @@
             "link": "shopify://collections/all"
           }
         },
-        "message_mTHNAD": {
-          "type": "message",
-          "settings": {
-            "text": "27th to 29th Nov, 11:59 PM",
-            "link_label": "",
-            "link": ""
-          }
-        },
         "message_C47bqf": {
           "type": "message",
           "settings": {
@@ -89,6 +81,14 @@
             "link": ""
           }
         },
+        "message_mTHNAD": {
+          "type": "message",
+          "settings": {
+            "text": "27th to 29th Nov",
+            "link_label": "",
+            "link": ""
+          }
+        },
         "message_handcrafted": {
           "type": "message",
           "disabled": true,
@@ -101,9 +101,9 @@
       },
       "block_order": [
         "message_first10",
-        "message_mTHNAD",
         "message_C47bqf",
         "message_aMTDRU",
+        "message_mTHNAD",
         "message_handcrafted"
       ],
       "settings": {
