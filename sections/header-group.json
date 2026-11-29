@@ -67,6 +67,7 @@
         },
         "message_mTHNAD": {
           "type": "message",
+          "disabled": true,
           "settings": {
             "text": "27th To 29th Nov, 11:59 PM",
             "link_label": "",
