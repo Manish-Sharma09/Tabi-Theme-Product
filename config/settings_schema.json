@@ -1481,6 +1481,13 @@
         "default": true
       },
       {
+        "type": "checkbox",
+        "id": "magic_checkout_gift_cards",
+        "label": "Send gift card redeemers to Shopify checkout",
+        "info": "Magic Checkout can't take gift cards below Shopify Plus. With Gift card on in Razorpay Dashboard > Magic Cart, a shopper who ticks \"Redeem gift card?\" in the cart goes to Shopify checkout to use it. Everyone else stays on Magic Checkout.",
+        "default": true
+      },
+      {
         "type": "text",
         "id": "magic_checkout_wait_text",
         "label": "Message while checkout opens",

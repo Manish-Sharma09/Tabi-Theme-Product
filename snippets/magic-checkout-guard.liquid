@@ -27,9 +27,17 @@
   5. Wallet buttons render inside Shopify's iframes, where no click can be
      caught, so they are hidden.
 
-  It never sends anyone to Shopify checkout. If Razorpay cannot be reached, or
-  keeps failing after a few fresh tries, the shopper is told so and stays on
-  the page. If Razorpay is down and orders have to go through Shopify
+  One door is left open on purpose: gift cards. Magic Checkout can't take
+  them below Shopify Plus, so Razorpay's Magic Cart has a "Redeem gift card?"
+  box (Razorpay Dashboard > Magic Cart > Gift card) that sends the shopper to
+  Shopify checkout to apply one. Ticking that box is the only thing that sets
+  the sidecart's isRedirectToNativeCheckout flag, so with Theme settings >
+  Magic Checkout > "Send gift card redeemers to Shopify checkout" on, that
+  message and the /checkout redirect it starts are let through.
+
+  Apart from that it never sends anyone to Shopify checkout. If Razorpay
+  cannot be reached, or keeps failing after a few fresh tries, the shopper is
+  told so and stays on the page. If Razorpay is down and orders have to go through Shopify
   checkout, turn it off in Theme settings > Magic Checkout.
 
   Razorpay only serves INR carts and switches itself off for anything else, so
@@ -89,6 +97,8 @@
       var GIVE_UP_AFTER = 40000;
       var MAX_REOPENS = 3;
       var REOPEN_WINDOW = 60000;
+      var GIFT_CARDS_NATIVE = {{ settings.magic_checkout_gift_cards | json }} === true;
+      var NATIVE_PASS_FOR = 10000;
       var PASS = 'data-tabi-magic-pass';
       var ENTRY = '[name="checkout"], .pdp-buy-now, .shopify-payment-button__button--unbranded, a[href]';
       var CHECKOUT_PATH =
@@ -101,6 +111,7 @@
       var scriptFailed = false;
       var reloads = 0;
       var reopens = [];
+      var nativeUntil = 0;
 
       /* Razorpay marks the moment its click listener is attached and sets
          RazorpayMagicBtnConfig right after it; either means it is listening. */
@@ -300,6 +311,12 @@
             payload &&
             payload.isRedirectToNativeCheckout
           ) {
+            /* The shopper ticked "Redeem gift card?": Razorpay sends them to
+               /checkout itself, right after this message. */
+            if (GIFT_CARDS_NATIVE) {
+              nativeUntil = Date.now() + NATIVE_PASS_FOR;
+              return;
+            }
             event.stopImmediatePropagation();
             payload.isRedirectToNativeCheckout = false;
             resend(event, message);
@@ -388,6 +405,7 @@
         window.navigation.addEventListener('navigate', function (event) {
           if (!event.cancelable || event.hashChange || event.navigationType === 'traverse') return;
           if (!isCheckoutUrl(event.destination.url)) return;
+          if (Date.now() < nativeUntil) return;
           event.preventDefault();
           reopen();
         });
@@ -398,6 +416,7 @@
         if (!event.persisted) return;
         if (pending) busy(pending.el, false);
         pending = null;
+        nativeUntil = 0;
         say('');
       });
 
