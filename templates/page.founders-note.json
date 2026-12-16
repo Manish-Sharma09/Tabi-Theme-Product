@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "opening": {
@@ -22,6 +31,9 @@
         "text_style": "lead",
         "show_rule": true,
         "button_label": "",
+        "button_link": "",
+        "button_style": "outline",
+        "link_weight": "600",
         "text_align": "left",
         "text_align_mobile": "left",
         "motion": true,
@@ -40,7 +52,8 @@
         "padding_top": 64,
         "padding_bottom": 72,
         "padding_top_mobile": 24,
-        "padding_bottom_mobile": 40
+        "padding_bottom_mobile": 40,
+        "anchor": ""
       }
     },
     "childhood": {
@@ -65,6 +78,9 @@
         "text_style": "body",
         "show_rule": false,
         "button_label": "",
+        "button_link": "",
+        "button_style": "outline",
+        "link_weight": "600",
         "text_align": "left",
         "text_align_mobile": "left",
         "motion": true,
@@ -78,10 +94,13 @@
         "heading_size_mobile": 34,
         "text_size": 22,
         "text_size_mobile": 19,
+        "lead_size": 30,
+        "lead_size_mobile": 24,
         "padding_top": 72,
         "padding_bottom": 72,
         "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40
+        "padding_bottom_mobile": 40,
+        "anchor": ""
       }
     },
     "cloth": {
@@ -106,6 +125,9 @@
         "text_style": "body",
         "show_rule": false,
         "button_label": "",
+        "button_link": "",
+        "button_style": "outline",
+        "link_weight": "600",
         "text_align": "left",
         "text_align_mobile": "left",
         "motion": true,
@@ -119,10 +141,13 @@
         "heading_size_mobile": 34,
         "text_size": 22,
         "text_size_mobile": 19,
+        "lead_size": 30,
+        "lead_size_mobile": 24,
         "padding_top": 72,
         "padding_bottom": 72,
         "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40
+        "padding_bottom_mobile": 40,
+        "anchor": ""
       }
     },
     "journey": {
@@ -193,13 +218,14 @@
         "padding_top": 72,
         "padding_bottom": 72,
         "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40
+        "padding_bottom_mobile": 40,
+        "anchor": ""
       }
     },
     "finding": {
       "type": "story-split",
       "settings": {
-        "image": "",
+        "image": "shopify://shop_images/DSC_9864-2.webp",
         "caption": "",
         "image_position": "right",
         "mobile_order": "text_first",
@@ -218,6 +244,9 @@
         "text_style": "body",
         "show_rule": false,
         "button_label": "",
+        "button_link": "",
+        "button_style": "outline",
+        "link_weight": "600",
         "text_align": "left",
         "text_align_mobile": "left",
         "motion": true,
@@ -231,10 +260,13 @@
         "heading_size_mobile": 34,
         "text_size": 22,
         "text_size_mobile": 19,
+        "lead_size": 30,
+        "lead_size_mobile": 24,
         "padding_top": 72,
         "padding_bottom": 72,
         "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40
+        "padding_bottom_mobile": 40,
+        "anchor": ""
       }
     },
     "hope": {
@@ -250,21 +282,27 @@
         "text_align": "left",
         "text_align_mobile": "left",
         "show_rule": false,
+        "highlight_lines": true,
+        "highlights_mobile": "stack",
+        "icon_size": 40,
+        "label_weight": "600",
+        "highlight_text_size": 15,
+        "highlight_text_size_mobile": 14,
+        "button_label_1": "Explore Our Collections",
+        "button_link_1": "/collections/all",
+        "button_style_1": "link",
+        "button_label_2": "",
+        "button_link_2": "",
+        "button_color": "#253c30",
+        "button_text_color": "#f9f7f4",
+        "button_weight": "400",
+        "button_padding": 48,
         "signoff": "With warmth,",
         "signature_width": 200,
         "signature_name": "Vandana Bhagat",
         "signature_role": "Founder, Tabi",
         "signature_name_size": 32,
         "signature_name_size_mobile": 28,
-        "button_label_1": "Explore Our Collections",
-        "button_link_1": "/collections/all",
-        "button_style_1": "link",
-        "button_label_2": "",
-        "button_color": "#253c30",
-        "button_text_color": "#f9f7f4",
-        "button_weight": "400",
-        "button_padding": 48,
-        "label_weight": "600",
         "motion": true,
         "palette": "sand",
         "background": "#f5efe3",
@@ -276,10 +314,13 @@
         "heading_size_mobile": 34,
         "text_size": 22,
         "text_size_mobile": 19,
+        "lead_size": 26,
+        "lead_size_mobile": 21,
         "padding_top": 72,
         "padding_bottom": 96,
         "padding_top_mobile": 40,
-        "padding_bottom_mobile": 56
+        "padding_bottom_mobile": 56,
+        "anchor": ""
       }
     }
   },
