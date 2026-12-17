@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero": {
@@ -66,7 +75,8 @@
       "settings": {
         "eyebrow": "Our story",
         "heading": "The things we choose to live with\ndeserve a little thought",
-        "text": "<p>Tabi began with a love for natural fabrics, the hands that work with them, and the small pleasures of everyday life. Today, we make clothing for women and children, textiles for the home, and objects meant to become part of the way we live. Each is a different expression of the same belief.</p>",
+        "heading_breaks_mobile": false,
+        "text": "<p>Tabi began with a love for natural fabrics, the hands that work with them, and the small pleasures of everyday life.&nbsp;</p><p>Today we make clothing for women and children, textiles for the home, and objects meant to become part of the way we live, each a different expression of the same belief.<br/></p>",
         "text_style": "body",
         "text_font": "heading",
         "width": "medium",
@@ -80,7 +90,20 @@
         "highlight_text_size": 18,
         "highlight_text_size_mobile": 17,
         "button_label_1": "",
+        "button_link_1": "",
+        "button_style_1": "filled",
         "button_label_2": "",
+        "button_link_2": "",
+        "button_color": "#253c30",
+        "button_text_color": "#f9f7f4",
+        "button_weight": "400",
+        "button_padding": 28,
+        "signoff": "",
+        "signature_width": 200,
+        "signature_name": "",
+        "signature_role": "",
+        "signature_name_size": 30,
+        "signature_name_size_mobile": 26,
         "motion": true,
         "palette": "sand",
         "background": "#f5efe3",
@@ -92,13 +115,13 @@
         "heading_size_mobile": 34,
         "text_size": 21,
         "text_size_mobile": 19,
+        "lead_size": 26,
+        "lead_size_mobile": 21,
         "padding_top": 56,
         "padding_bottom": 56,
         "padding_top_mobile": 32,
         "padding_bottom_mobile": 32,
-        "lead_size": 26,
-        "lead_size_mobile": 21,
-        "heading_breaks_mobile": false
+        "anchor": ""
       }
     },
     "moments": {
@@ -109,7 +132,8 @@
           "settings": {
             "image": "shopify://shop_images/8106694.jpg",
             "label": "",
-            "caption": "A cup of tea before the house wakes up."
+            "caption": "A cup of tea before the house wakes up.",
+            "link": ""
           }
         },
         "moment_shirt": {
@@ -117,7 +141,8 @@
           "settings": {
             "image": "shopify://shop_images/DSC_4043.webp",
             "label": "",
-            "caption": "A shirt that feels right the moment you put it on."
+            "caption": "A shirt that feels right the moment you put it on.",
+            "link": ""
           }
         },
         "moment_children": {
@@ -125,7 +150,8 @@
           "settings": {
             "image": "shopify://shop_images/Ira.jpg",
             "label": "",
-            "caption": "Children running through the last hour of sunlight."
+            "caption": "Children running through the last hour of sunlight.",
+            "link": ""
           }
         },
         "moment_tray": {
@@ -133,7 +159,8 @@
           "settings": {
             "image": "shopify://shop_images/Uraiyur_Brass_Shell_Bowl_Large..webp",
             "label": "",
-            "caption": "The familiar tray you bring out when friends arrive."
+            "caption": "The familiar tray you bring out when friends arrive.",
+            "link": ""
           }
         }
       },
@@ -147,42 +174,44 @@
         "eyebrow": "Everyday moments",
         "heading": "The things we return to",
         "text": "<p>Some of the nicest parts of a day are easily overlooked.</p>",
+        "footer_text": "<p>This is the life we design for: ordinary, sometimes messy, often beautiful. We want the things we make to belong naturally to it.<br/></p>",
+        "text_font": "heading",
+        "width": "medium",
+        "text_align": "center",
+        "text_align_mobile": "left",
         "list_label": "Everyday moments",
         "row_width": "wide",
         "columns": 4,
         "ratio": "1 / 1",
         "gap": 12,
+        "header_gap": 40,
         "shape": "rounded",
         "shape_mobile": "rounded",
         "corner_radius": 32,
         "corner_radius_mobile": 16,
         "caption_align": "center",
+        "caption_align_mobile": "left",
+        "label_weight": "600",
+        "caption_size": 18,
+        "caption_size_mobile": 17,
         "mobile_layout": "swipe",
         "mobile_in_view": "64",
         "show_dots": true,
         "motion": true,
         "palette": "sand",
         "background": "#f5efe3",
-        "accent_color": "#7f7b74",
-        "padding_top": 56,
-        "padding_bottom": 56,
-        "padding_top_mobile": 32,
-        "padding_bottom_mobile": 32,
-        "text_font": "heading",
-        "width": "medium",
-        "text_align": "center",
-        "text_align_mobile": "left",
-        "header_gap": 40,
         "heading_color": "#253c30",
         "text_color": "#3d3b37",
+        "accent_color": "#7f7b74",
         "heading_size": 46,
         "heading_size_mobile": 34,
         "text_size": 20,
         "text_size_mobile": 18,
-        "footer_text": "<p>This is the life we design for. It is ordinary, sometimes messy, often beautiful. We want the things we make to belong naturally to it.</p>",
-        "caption_size": 18,
-        "caption_size_mobile": 17,
-        "caption_align_mobile": "left"
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 32,
+        "anchor": ""
       }
     },
     "roots": {
@@ -195,14 +224,17 @@
         "ratio": "5 / 4",
         "media_share": 45,
         "gap": 64,
+        "media_align": "center",
         "shape": "rounded",
         "shape_mobile": "rounded",
         "corner_radius": 32,
         "corner_radius_mobile": 16,
         "eyebrow": "Our roots",
         "heading": "A lifetime in textiles",
-        "text": "<p>Our roots go back decades, to a family garment-making business and a lifetime spent understanding cloth.</p><p>Long before Tabi, there were years of working with fabrics, developing designs, refining fits and making garments for people around the world.</p><p>That experience remains part of how we work today.</p><p>We know how much difference the right fabric can make. How a few changes to a cut can alter the way something feels. How the smallest finishing details can make a piece worth keeping.</p><p>Tabi gives us the freedom to bring that knowledge into collections that feel personally meaningful to us.</p>",
+        "text": "<p>Our roots go back decades, to a family garment-making business and years spent understanding cloth: developing designs, refining fits, making garments for people around the world.&nbsp;</p><p>We know how much difference the right fabric makes, how a small change to a cut alters the way something feels, how the smallest finishing details make a piece worth keeping.&nbsp;</p><p>Tabi gives us the freedom to bring that knowledge into collections that feel personally meaningful.</p>",
         "text_font": "heading",
+        "text_style": "body",
+        "show_rule": false,
         "button_label": "Meet Our Founder",
         "button_link": "shopify://pages/founders-note",
         "button_style": "link",
@@ -220,10 +252,13 @@
         "heading_size_mobile": 34,
         "text_size": 20,
         "text_size_mobile": 18,
+        "lead_size": 30,
+        "lead_size_mobile": 24,
         "padding_top": 56,
         "padding_bottom": 56,
         "padding_top_mobile": 32,
-        "padding_bottom_mobile": 32
+        "padding_bottom_mobile": 32,
+        "anchor": ""
       }
     },
     "fabrics": {
@@ -234,7 +269,8 @@
           "settings": {
             "image": "shopify://shop_images/DSC_4005-2.webp",
             "label": "Natural fabrics",
-            "caption": "The lightness of cotton cambric. The crisp hand of poplin. The structure of twill. The softness that comes with a well-worn piece of clothing."
+            "caption": "The lightness of cotton cambric. The crisp hand of poplin. The structure of twill. The softness that comes with a well-worn piece of clothing.",
+            "link": ""
           }
         },
         "approach_details": {
@@ -242,7 +278,8 @@
           "settings": {
             "image": "shopify://shop_images/Copy_of_VideoCapture_20250321-124300.jpg",
             "label": "Block print",
-            "caption": "We love handwork, too. The tiny variations in a block print."
+            "caption": "We love handwork, too. The tiny variations in a block print.",
+            "link": ""
           }
         },
         "approach_last": {
@@ -250,7 +287,8 @@
           "settings": {
             "image": "shopify://shop_images/Copy_of_VideoCapture_20250321-171256.jpg",
             "label": "Embroidery",
-            "caption": "The character of an embroidered flower, the unexpected charm of patchwork."
+            "caption": "The character of an embroidered flower, the unexpected charm of patchwork.",
+            "link": ""
           }
         }
       },
@@ -263,6 +301,7 @@
         "eyebrow": "Our approach",
         "heading": "Made to be worn.\nMade to be lived with.",
         "text": "<p>We have a particular affection for natural fabrics.</p>",
+        "footer_text": "<p>Some of our pieces are quiet and understated. Others have plenty of personality. What matters is that they're enjoyable to use, comfortable to live with, and interesting enough to keep coming back to.</p>",
         "text_font": "heading",
         "width": "medium",
         "text_align": "center",
@@ -278,6 +317,7 @@
         "corner_radius": 32,
         "corner_radius_mobile": 16,
         "caption_align": "center",
+        "caption_align_mobile": "left",
         "label_weight": "600",
         "caption_size": 18,
         "caption_size_mobile": 17,
@@ -298,8 +338,7 @@
         "padding_bottom": 56,
         "padding_top_mobile": 32,
         "padding_bottom_mobile": 32,
-        "footer_text": "<p>Some of our pieces are quiet and understated. Others have plenty of personality. What matters is that they're enjoyable to use, comfortable to live with, and interesting enough to keep coming back to.</p>",
-        "caption_align_mobile": "left"
+        "anchor": ""
       }
     },
     "impact": {
@@ -310,7 +349,8 @@
           "settings": {
             "image": "shopify://shop_images/tabi_grain_62_of_187_1.webp",
             "label": "Product",
-            "caption": "A garment's value isn't determined by how green its label looks.\n\nIt's in the fabric you enjoy wearing, the fit you reach for again, the details you continue to appreciate, and the years of use it finds in your wardrobe.\n\nWe choose natural fabrics and explore craft and design with that longer relationship in mind.\n\nBecause the things we value are often the things we take better care of."
+            "caption": "A garment's value isn't in how green its label looks. \n\nIt's in the fabric you enjoy, the fit you reach for again, and the years of use it finds in your wardrobe. \n\nWe choose natural fabrics and design for that longer relationship.",
+            "link": ""
           }
         },
         "pillar_process": {
@@ -318,7 +358,8 @@
           "settings": {
             "image": "shopify://shop_images/Copy_of_VideoCapture_20250321-170744.jpg",
             "label": "Process",
-            "caption": "We believe in making closer to demand and being accountable for what remains.\n\nMuch of our clothing is made after an order is placed, rather than producing large quantities in anticipation of sales.\n\nWe also find new uses for leftover fabrics through patchwork, smaller textile products and other upcycling initiatives.\n\nThere is always room to improve how we work. What matters is being willing to examine the process, not just admire the finished product."
+            "caption": "We believe in making closer to demand and being accountable for what remains.\n\nMuch of our clothing is made after an order is placed, rather than producing large quantities in anticipation of sales.\n\nWe also find new uses for leftover fabrics through patchwork, smaller textile products and other upcycling initiatives.\n\nThere is always room to improve. What matters is examining the process, not just admiring the finished product.",
+            "link": ""
           }
         },
         "pillar_people": {
@@ -326,7 +367,8 @@
           "settings": {
             "image": "shopify://shop_images/Copy_of_VideoCapture_20250321-124147.jpg",
             "label": "People",
-            "caption": "Behind every garment is someone who knows how to make it.\n\nSomeone who understands the fabric, guides it through a sewing machine, finishes a seam, embroiders a flower or makes sure the final piece is ready to wear.\n\nWe believe their working environment should reflect the value of that skill.\n\nNatural daylight, clean and hygienic facilities, comfortable space between workstations, and wages that recognise their contribution are all part of how we operate.\n\nThese might sound like ordinary expectations. In 2026, they should be.\n\nFor us, the people who make Tabi are not simply a part of the production process. They are the people who make everything else possible."
+            "caption": "Behind every garment is someone who knows how to make it.\n\nSomeone who understands the fabric, guides it through a sewing machine, finishes a seam, embroiders a flower or makes sure the final piece is ready to wear.\n\nWe believe their working environment should reflect the value of that skill.\n\nNatural daylight, clean and hygienic facilities, comfortable space between workstations, and wages that recognise their contribution are all part of how we operate.\n\nThese might sound like ordinary expectations. In 2026, they should be.\n\nFor us, the people who make Tabi are not simply a part of the production process. They are the people who make everything else possible.",
+            "link": ""
           }
         }
       },
@@ -338,7 +380,8 @@
       "settings": {
         "eyebrow": "Our values",
         "heading": "A little more thought\nbehind what we make",
-        "text": "<p>We believe the responsibility of making something extends beyond the finished product. It matters what we make, how we make it, and the lives of the people who make it. At Tabi, we think about this through three connected ideas: Product, Process and People.</p>",
+        "text": "<p>We believe the responsibility of making something extends beyond the finished product. At Tabi we think about this through three connected ideas: Product, Process and People.<br/></p>",
+        "footer_text": "",
         "text_font": "heading",
         "width": "wide",
         "text_align": "center",
@@ -354,6 +397,7 @@
         "corner_radius": 32,
         "corner_radius_mobile": 16,
         "caption_align": "left",
+        "caption_align_mobile": "left",
         "label_weight": "400",
         "caption_size": 18,
         "caption_size_mobile": 17,
@@ -374,8 +418,7 @@
         "padding_bottom": 64,
         "padding_top_mobile": 32,
         "padding_bottom_mobile": 32,
-        "anchor": "impact",
-        "caption_align_mobile": "left"
+        "anchor": "impact"
       }
     },
     "upcycle": {
@@ -384,19 +427,28 @@
         "upcycle_1": {
           "type": "picture",
           "settings": {
-            "image": "shopify://shop_images/8108413-3.jpg"
+            "image": "shopify://shop_images/8108413-3.jpg",
+            "label": "",
+            "caption": "",
+            "link": ""
           }
         },
         "upcycle_2": {
           "type": "picture",
           "settings": {
-            "image": "shopify://shop_images/Terracotta_Bolster_Cover.jpg"
+            "image": "shopify://shop_images/Terracotta_Bolster_Cover.jpg",
+            "label": "",
+            "caption": "",
+            "link": ""
           }
         },
         "upcycle_3": {
           "type": "picture",
           "settings": {
-            "image": "shopify://shop_images/20024-H12-Shannon.jpg"
+            "image": "shopify://shop_images/20024-H12-Shannon.jpg",
+            "label": "",
+            "caption": "",
+            "link": ""
           }
         }
       },
@@ -409,6 +461,7 @@
         "eyebrow": "Our impact",
         "heading": "Giving fabric another life",
         "text": "<p>Making things inevitably leaves things behind. And when you have spent a lifetime working with textiles, it becomes difficult to look at a piece of leftover fabric and see only waste. Through Upcycle by Tabi, we've explored ways of giving fabric remnants a new purpose.</p>",
+        "footer_text": "<p>Some become patchwork and smaller textile pieces. Others are repurposed as filling for mattresses that find their way to families in our wider community.&nbsp;</p><p>A piece of fabric may have finished one journey, but that doesn't always mean it has nothing left to give. It's a small but meaningful part of how we continue learning to make more responsibly.</p>",
         "text_font": "heading",
         "width": "wide",
         "text_align": "center",
@@ -424,6 +477,7 @@
         "corner_radius": 32,
         "corner_radius_mobile": 16,
         "caption_align": "center",
+        "caption_align_mobile": "left",
         "label_weight": "600",
         "caption_size": 18,
         "caption_size_mobile": 17,
@@ -444,8 +498,7 @@
         "padding_bottom": 56,
         "padding_top_mobile": 32,
         "padding_bottom_mobile": 32,
-        "footer_text": "<p>Some become patchwork and smaller textile pieces. Others are repurposed as filling for mattresses that find their way to families in our wider community. A piece of fabric may have finished one journey, but that doesn't always mean it has nothing left to give. It's a small but meaningful part of how we continue learning to make more responsibly.</p>",
-        "caption_align_mobile": "left"
+        "anchor": ""
       }
     },
     "closing": {
@@ -453,35 +506,53 @@
       "settings": {
         "eyebrow": "The next chapter",
         "heading": "The journey continues",
-        "text": "<p>Tabi takes its name from the Japanese word for <em>journey</em>. We began with clothing, but our curiosity has always extended to the way we live. The fabrics we bring into our homes. The objects we reach for every day. The rituals we share with the people around us.</p><p>As Tabi grows, so will the ways we explore these ideas. We don't have a finished picture of everything Tabi will become. And perhaps that's what makes the journey interesting.</p><p>For now, we're glad you're here.</p>",
+        "heading_breaks_mobile": true,
+        "text": "<p>Tabi takes its name from the Japanese word for journey.&nbsp;</p><p>We began with clothing, but our curiosity extends to the way we live: the fabrics in our homes, the objects we reach for every day, the rituals we share.&nbsp;</p><p>We don't have a finished picture of everything Tabi will become. Perhaps that's what makes the journey interesting.<br/><br/>And we're glad you're here.</p>",
         "text_style": "body",
         "text_font": "heading",
         "width": "medium",
         "text_align": "center",
         "text_align_mobile": "left",
         "show_rule": false,
+        "highlight_lines": true,
+        "highlights_mobile": "stack",
+        "icon_size": 40,
+        "label_weight": "600",
+        "highlight_text_size": 15,
+        "highlight_text_size_mobile": 14,
         "button_label_1": "Explore Our Collections",
         "button_link_1": "/collections/all",
+        "button_style_1": "filled",
         "button_label_2": "Meet Our Founder",
         "button_link_2": "shopify://pages/founders-note",
         "button_color": "#253c30",
         "button_text_color": "#f9f7f4",
         "button_weight": "400",
         "button_padding": 48,
+        "signoff": "",
+        "signature_width": 200,
+        "signature_name": "",
+        "signature_role": "",
+        "signature_name_size": 30,
+        "signature_name_size_mobile": 26,
         "motion": true,
         "palette": "sand",
         "background": "#f5efe3",
         "heading_color": "#253c30",
         "text_color": "#3d3b37",
         "accent_color": "#7f7b74",
+        "mark_color": "#c46a50",
         "heading_size": 46,
         "heading_size_mobile": 34,
         "text_size": 20,
         "text_size_mobile": 18,
+        "lead_size": 26,
+        "lead_size_mobile": 21,
         "padding_top": 56,
         "padding_bottom": 56,
         "padding_top_mobile": 32,
-        "padding_bottom_mobile": 32
+        "padding_bottom_mobile": 32,
+        "anchor": ""
       }
     }
   },
